@@ -74,6 +74,21 @@ def build_expectations(cfg: DatasetConfig, ref: pd.DataFrame) -> list:
             )
         )
 
+    # 3 bis. Numériques : la médiane reste dans un facteur 2 de celle de l'entraînement.
+    #    Attrape un changement d'unité (milliers, années au lieu de mois…) qui laisse chaque
+    #    valeur dans les bornes ci-dessus, mais décale toute la colonne.
+    for col in numeric:
+        med = float(ref[col].median())
+        lo, hi = (med / 2, med * 2) if med > 0 else (med - 1, med + 1)
+        add(
+            E.ExpectColumnMedianToBeBetween(
+                column=col,
+                min_value=lo,
+                max_value=hi,
+                description=f"Médiane de {col} entre {lo:.3g} et {hi:.3g} (unité cohérente)",
+            )
+        )
+
     # 4. Catégorielles : modalités vues à l'entraînement (une autre est inconnue du modèle)
     for col in categorical:
         observed = sorted(ref[col].dropna().unique().tolist(), key=str)
