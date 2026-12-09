@@ -1,6 +1,6 @@
 # Mission autonome — Lab 3 : un défaut que le contrat laisse passer
 
-Binôme : Ouali Roudaina et **<nom du partenaire à compléter>**
+Binôme : Ouali Roudaina et Nour GHouil
 
 ## 1. Le problème
 
