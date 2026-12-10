@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/predict,HTTPError('503 Server Error: Service Unavailable for url: /predict'),10674,2026-12-10T09:48:29Z,2026-12-10T09:51:08Z
