@@ -98,10 +98,12 @@ def get_metadata():
         "model": {k: metadata.get(k) for k in MODEL_KEYS},
     }
 
+
 @app.get("/version")
 def version():
     # Lab 5 : quelle version a répondu ? (canary, rollback)
     return {"version": API_VERSION, "model_version": MODEL_VERSION}
+
 
 @app.post("/predict", response_model=PredictResponse)
 def predict(req: PredictRequest):
