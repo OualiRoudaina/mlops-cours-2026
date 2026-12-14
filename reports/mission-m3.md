@@ -34,8 +34,9 @@ Fabrication du fichier défectueux (médiane 2,32, max 18,42 au lieu de 2 320 et
 
 ```python
 import pandas as pd
+
 df = pd.read_csv("data/raw/dataset.csv")
-df["credit_amount"] = (df["credit_amount"] / 1000).round(3)   # export en milliers de DM
+df["credit_amount"] = (df["credit_amount"] / 1000).round(3)  # export en milliers de DM
 df.to_csv("reports/tmp/montants_en_kDM.csv", index=False)
 ```
 

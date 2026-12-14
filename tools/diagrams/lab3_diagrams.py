@@ -1,4 +1,4 @@
-"""Schémas du Lab 3 (PNG) : flux du lab, les trois gates, contrat de données, drift, tests de modèle.
+"""Schémas du Lab 3 (PNG) : flux du lab, trois gates, contrat de données, drift, tests de modèle.
 
 Régénérer (depuis la racine du repo) :
     uv run --no-project --with matplotlib python tools/diagrams/lab3_diagrams.py
@@ -109,7 +109,19 @@ def gates():
     box(ax, 86, y, 15, 14, "train", "modèle", **plain)
     box(ax, 105, y + 12, 17, 12, "evaluate", "métriques", **plain)
     box(ax, 105, y - 10, 17, 14, "validate_model", "GATE 3 : Evidently\n+ tests pytest", **gate)
-    box(ax, 140, y, 17, 14, "register", "MLflow\n@champion", fill=PALE_NAVY, edge=NAVY, tsize=10.5, ssize=8.5)
+    box(
+        ax,
+        140,
+        y,
+        17,
+        14,
+        "register",
+        "MLflow\n@champion",
+        fill=PALE_NAVY,
+        edge=NAVY,
+        tsize=10.5,
+        ssize=8.5,
+    )
     arrow(ax, 17, y + 7, 21, y + 7, "", color=NAVY)
     arrow(ax, 40, y + 7, 44, y + 7, "", color=NAVY)
     arrow(ax, 59, y + 7, 63, y + 7, "", color=NAVY)
@@ -125,7 +137,8 @@ def gates():
         66,
         18,
         "Données corrompues (gate 1 en rouge)",
-        "prepare, train, register ne sont jamais lancés :\npas de modèle construit sur de mauvaises données",
+        "prepare, train, register ne sont jamais lancés :\n"
+        "pas de modèle construit sur de mauvaises données",
         fill=PALE_RED,
         edge=RED,
         ssize=9.5,
@@ -137,7 +150,8 @@ def gates():
         71,
         18,
         "Chaque gate publie un rapport HTML",
-        "visible dans l'interface Kubeflow (Visualization)\net des chiffres : n_failed, n_drifted, roc_auc",
+        "visible dans l'interface Kubeflow (Visualization)\n"
+        "et des chiffres : n_failed, n_drifted, roc_auc",
         fill=WHITE,
         edge=MUTED,
         ssize=9.5,
@@ -180,8 +194,30 @@ def contrat():
         ssize=10,
     )
     arrow(ax, 37, 44, 50, 44, "--build-suite", color=NAVY, loff=(0, 1.5))
-    box(ax, 115, 44, 42, 18, "Données propres", "tout passe : exit 0\nle pipeline continue", fill=PALE_TEAL, edge=TEAL, ssize=10)
-    box(ax, 115, 20, 42, 18, "Données corrompues", "une règle casse : exit 1\nle pipeline s'arrête", fill=PALE_RED, edge=RED, ssize=10)
+    box(
+        ax,
+        115,
+        44,
+        42,
+        18,
+        "Données propres",
+        "tout passe : exit 0\nle pipeline continue",
+        fill=PALE_TEAL,
+        edge=TEAL,
+        ssize=10,
+    )
+    box(
+        ax,
+        115,
+        20,
+        42,
+        18,
+        "Données corrompues",
+        "une règle casse : exit 1\nle pipeline s'arrête",
+        fill=PALE_RED,
+        edge=RED,
+        ssize=10,
+    )
     arrow(ax, 102, 50, 115, 53, "", color=TEAL)
     arrow(ax, 102, 38, 115, 29, "", color=RED)
     ax.text(
@@ -213,7 +249,10 @@ def drift():
 
     x0, y0, w, h = 4, 14, 70, 40
     ax.add_patch(plt.Rectangle((x0, y0), w, h, facecolor=WHITE, edgecolor=MUTED, lw=1))
-    for mu, sd, col, lab in ((36, 10, NAVY, "entraînement (référence)"), (28, 8, ORANGE, "nouvelles demandes")):
+    for mu, sd, col, _lab in (
+        (36, 10, NAVY, "entraînement (référence)"),
+        (28, 8, ORANGE, "nouvelles demandes"),
+    ):
         ys = curve(mu, sd)
         px = x0 + (xs - 18) / (75 - 18) * w
         py = y0 + 2 + ys / ys.max() * (h - 8)
@@ -221,7 +260,14 @@ def drift():
         ax.fill_between(px, y0 + 2, py, color=col, alpha=0.12)
     ax.text(x0 + w / 2, y0 - 4, "âge du demandeur", ha="center", fontsize=10, color=MUTED)
     ax.text(x0 + w - 30, y0 + h - 5, "— entraînement", fontsize=10, color=NAVY, fontweight="bold")
-    ax.text(x0 + w - 30, y0 + h - 9, "— nouvelles demandes", fontsize=10, color=ORANGE, fontweight="bold")
+    ax.text(
+        x0 + w - 30,
+        y0 + h - 9,
+        "— nouvelles demandes",
+        fontsize=10,
+        color=ORANGE,
+        fontweight="bold",
+    )
     # Tableau : résultat réel de src/detect_drift.py sur le scénario du lab
     box(ax, 82, 14, 75, 40, "", "", fill=LIGHT, edge=NAVY)
     rows = [
@@ -237,7 +283,9 @@ def drift():
             xx = 85 + [0, 25, 43, 58][j]
             bold = i == 0 or cell == "DRIFT"
             color = RED if cell == "DRIFT" else (NAVY if i == 0 else "#0F172A")
-            ax.text(xx, yy, cell, fontsize=10.5, color=color, fontweight="bold" if bold else "normal")
+            ax.text(
+                xx, yy, cell, fontsize=10.5, color=color, fontweight="bold" if bold else "normal"
+            )
     ax.text(
         80,
         4,
@@ -277,7 +325,8 @@ def comportement():
         ),
         (
             "Directionnel",
-            "emprunter 50 % de plus,\nou 50 % plus longtemps,\nne doit pas faire baisser\nle risque prédit",
+            "emprunter 50 % de plus,\nou 50 % plus longtemps,\n"
+            "ne doit pas faire baisser\nle risque prédit",
             ORANGE,
             PALE_ORANGE,
         ),
