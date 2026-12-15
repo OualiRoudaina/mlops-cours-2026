@@ -4,6 +4,8 @@
 Le schéma d'entrée est construit à partir de dataset.yaml : aucune colonne n'est écrite
 ici, changer de dataset ne demande aucune modification de ce fichier.
 
+Construite, testée et publiée par la CI (Lab 6), puis déployée par Argo CD.
+
 Lancement local (depuis la racine du repo) :
     uv run python -m uvicorn app.serve:app --app-dir packaging --port 8000
 """
