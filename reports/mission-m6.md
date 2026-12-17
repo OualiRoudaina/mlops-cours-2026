@@ -66,7 +66,7 @@ $ uv run pytest -q          ->  38 passed    (37 + le nouveau test)
 $ uv run ruff check .       ->  All checks passed!
 ```
 
-Run de la CI après l'annulation : voir la PR #13 (run vert à ajouter ici).
+Run de la CI après l'annulation (commit `9772503`) : **`CI scoring` n°11, `success`** — https://github.com/OualiRoudaina/mlops-cours-2026/actions/runs/50028959132
 
 `make check-m6` n'est pas affecté : le test s'ajoute aux 37 existants, rien d'autre n'est modifié.
 
