@@ -1799,7 +1799,7 @@ cp labs/m8-governance/starter/compliance-ai-act.md reports/compliance-ai-act.md
   audit annuel.
 
 > [!IMPORTANT]
-> **Où en est le calendrier de l'AI Act (octobre 2026) ?**
+> **Où en est le calendrier de l'AI Act (décembre 2026) ?**
 > Interdictions (art. 5) : applicables depuis le 2 février 2025. Modèles d'IA à usage général :
 > 2 août 2025. Transparence (art. 50) : 2 août 2026. Le règlement « Digital Omnibus »
 > (UE) 2026/1744, publié au Journal officiel le 24 juillet 2026, a **reporté** les obligations
@@ -1809,6 +1809,15 @@ cp labs/m8-governance/starter/compliance-ai-act.md reports/compliance-ai-act.md
 > Le report ne change rien au RGPD (art. 22 applicable depuis 2018) ni à la directive
 > (UE) 2023/2225 sur le crédit aux consommateurs, applicable à partir du 20 novembre 2026
 > (droit à une intervention humaine en cas d'évaluation automatisée de la solvabilité).
+> Le 19 mai 2026, la Commission a publié un **projet de lignes directrices** sur la
+> classification à haut risque (art. 6) : un système qui évalue la solvabilité reste à haut
+> risque même s'il fait aussi autre chose (par exemple, la tarification intégrée au même
+> processus) ; voir l'[analyse de William Fry](https://www.williamfry.com/knowledge/high-risk-ai-in-financial-services/).
+> Côté sécurité, le **Cyber Resilience Act** (règlement (UE) 2024/2847) impose depuis le
+> 11 septembre 2026 de signaler les vulnérabilités activement exploitées dans les produits
+> logiciels mis sur le marché de l'UE ; le reste (gestion des vulnérabilités, SBOM) s'applique
+> le 11 décembre 2027 ; voir le [NCSC irlandais](https://ncsc.gov.ie/cra/). Il vise les
+> produits, pas un service interne de la banque : à mentionner si le modèle était vendu.
 > Vérifiez toujours les dates à la source le jour où vous écrivez le rapport.
 
 Enfin, committez l'audit (sans les pickles de démonstration), poussez la branche et ouvrez la
