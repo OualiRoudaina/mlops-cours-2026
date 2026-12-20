@@ -62,7 +62,7 @@ Horaires en UTC, le 20 décembre 2026 (relevés dans les journaux des jobs et da
 | 17:08 | Job manuel : 2/20 variables en dérive, `age` PSI 1,349 et `credit_amount` PSI 0,505 (seuil 0,25) |
 | 17:10 – 17:14 | `ScoringDataDrift` en Pending pour `age` et `credit_amount` |
 | 17:15 | `ScoringDataDrift` en Firing pour `age` et `credit_amount` |
-| 17:15 | Notification : non constatée, l'adresse du webhook de test n'a pas été vérifiée |
+| 17:15 | Notification : non constatée pendant la démo (secret `slack-webhook` encore à sa valeur par défaut) ; corrigée, puis vérifiée par des alertes de test à 22:29 UTC, routées vers `slack-ml` (route `team=ml-platform`) et reçues sur webhook.site |
 | — | Ré-entraînement (webhook CT, étape 9.4) : non réalisé |
 
 Les PSI sont plus faibles que dans l'énoncé, car la fenêtre de 5000 demandes mélange encore du trafic normal et du trafic dérivé. `ScoringPositiveRateShift` ne s'est pas déclenchée. Ce qui a empêché l'étape 9.4 : la VM dispose de 8 Go de RAM sur un poste de 15 Go déjà occupé à 13 Go, ce qui ne laisse pas la place de relancer Kubeflow à côté de la stack de monitoring ; le S3 (SeaweedFS) n'était pas joignable depuis la VM sans `make pf` ; et le `.env` ne contient pas les variables `CT_*` attendues par le webhook.
