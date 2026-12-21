@@ -1,0 +1,28 @@
+Mon Dec 21 00:22:30 UTC 2026
+-- taux de refus, fenêtre 10m
+age              >=25                   0.537
+personal_status  male single            0.471
+foreign_worker   yes                    nan
+personal_status  female div/dep/mar     0.756
+personal_status  male div/sep           0.857
+age              <25                    0.683
+personal_status  male mar/wid           0.520
+foreign_worker   no                     0.568
+-- taux de refus, fenêtre 6h
+age              <25                    0.689
+age              >=25                   0.561
+foreign_worker   no                     0.414
+foreign_worker   yes                    0.593
+personal_status  female div/dep/mar     0.707
+personal_status  male div/sep           0.662
+personal_status  male mar/wid           0.583
+personal_status  male single            0.517
+-- débit (req/s), fenêtre 10m
+age              >=25                   0.391
+personal_status  male single            0.297
+foreign_worker   yes                    0.000
+personal_status  female div/dep/mar     0.147
+personal_status  male div/sep           0.012
+age              <25                    0.108
+personal_status  male mar/wid           0.043
+foreign_worker   no                     0.499

@@ -1,0 +1,2 @@
+essai D (00:19 UTC) : incident à 0.5 req/s lancé, mais le trafic normal s'était arrêté.
+foreign_worker=yes = nan, job de drift 2/20 en dérive -> incident non silencieux, mesure invalide.

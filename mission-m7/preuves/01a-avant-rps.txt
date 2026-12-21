@@ -1,0 +1,17 @@
+Mon Dec 21 11:01:40 UTC 2026
+RPS /predict (5m) :
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {},
+                "value": [
+                    1797850900.728,
+                    "8.28301841269841"
+                ]
+            }
+        ]
+    }
+}

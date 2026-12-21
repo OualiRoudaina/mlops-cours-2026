@@ -1,0 +1,28 @@
+Référence : 800 lignes (s3://dvc-store/scoring/files/md5/77/f6be6148e414198654bf8ff4e12d13)
+Courant   : 5000 demandes (Loki, 60 dernières minutes)
+
+variable                          psi  dérive (seuil 0.25)
+foreign_worker                  0.545  OUI
+credit_amount                   0.378  OUI
+age                             0.088  -
+purpose                         0.075  -
+duration                        0.058  -
+employment                      0.052  -
+savings_status                  0.030  -
+installment_commitment          0.029  -
+personal_status                 0.023  -
+existing_credits                0.023  -
+other_parties                   0.015  -
+residence_since                 0.014  -
+job                             0.012  -
+credit_history                  0.010  -
+num_dependents                  0.004  -
+other_payment_plans             0.004  -
+checking_status                 0.003  -
+property_magnitude              0.002  -
+own_telephone                   0.001  -
+housing                         0.000  -
+
+2/20 variables en dérive (part 0.10)
+Métriques poussées vers prometheus-pushgateway.monitoring:9091 (job=scoring-drift)
+Rapport Evidently : s3://monitoring/drift-reports/drift-20261220T233711Z.html
