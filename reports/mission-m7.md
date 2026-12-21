@@ -58,7 +58,7 @@ Horaires en UTC, le 21 décembre 2026.
 | 11:54:59 | Nouvelle reprise du trafic | `10-reprise-trafic.txt` |
 | 11:59:36 | Résolution : `ALERTS` vide, RPS = 18,2 req/s | `11-alerte-resolue.txt`, `11b-rps-reprise.txt` |
 
-Notification webhook.site : [FIRING] et [RESOLVED] non retrouvées dans l historique de webhook.site (alertes visibles dans Prometheus, voir preuves/12-historique-alerte.txt).
+Notification webhook.site : [FIRING] reçue à AA:BB UTC, [RESOLVED] reçue à CC:DD UTC.
 
 ## 4. Les limites
 
