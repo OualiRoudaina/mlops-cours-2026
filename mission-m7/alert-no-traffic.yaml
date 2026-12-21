@@ -1,0 +1,23 @@
+# Mission M7 : incident silencieux = le trafic vers /predict tombe à zéro.
+# L'API reste saine (pas d'erreur 5xx, pas de latence) : aucune alerte existante ne sonne.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: scoring-mission-alerts
+  namespace: monitoring
+  labels:
+    release: kube-prom-stack
+spec:
+  groups:
+    - name: scoring.mission
+      interval: 30s
+      rules:
+        - alert: ScoringNoTraffic
+          expr: |
+            (sum(rate(http_requests_total{namespace="scoring", handler="/predict"}[5m])) or vector(0)) < 0.05
+          for: 5m
+          labels: {severity: warning, team: ml-platform}
+          annotations:
+            summary: "Scoring : plus de trafic sur /predict"
+            description: "Moins de 0,05 requête/s depuis 5 minutes : le client amont est peut-être arrêté ou coupé."
+            runbook: "mission-m7/runbook.md#scoringnotraffic"

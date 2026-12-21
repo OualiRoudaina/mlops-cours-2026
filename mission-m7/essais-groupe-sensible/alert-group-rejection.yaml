@@ -1,0 +1,32 @@
+# Mission M7 : incident silencieux = un groupe sensible reçoit soudain beaucoup plus de refus
+# alors que le taux global, la latence et les erreurs restent normaux.
+# PrometheusRule séparée de scoring-alerts : le groupe scoring.alerts (vérifié par make check-m7)
+# reste intact.
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: scoring-mission-alerts
+  namespace: monitoring
+  labels:
+    release: kube-prom-stack
+spec:
+  groups:
+    - name: scoring.mission
+      interval: 30s
+      rules:
+        - alert: ScoringGroupRejectionShift
+          expr: |
+            abs(
+              sum by (attribute, group) (rate(ml_predictions_by_group_total{namespace="scoring", outcome="1"}[10m]))
+              / sum by (attribute, group) (rate(ml_predictions_by_group_total{namespace="scoring"}[10m]))
+              -
+              sum by (attribute, group) (rate(ml_predictions_by_group_total{namespace="scoring", outcome="1"}[6h]))
+              / sum by (attribute, group) (rate(ml_predictions_by_group_total{namespace="scoring"}[6h]))
+            ) > 0.10
+            and sum by (attribute, group) (rate(ml_predictions_by_group_total{namespace="scoring"}[10m])) > 0.5
+          for: 5m
+          labels: {severity: warning, team: ml-platform}
+          annotations:
+            summary: "Scoring : taux de refus anormal pour {{ $labels.attribute }}={{ $labels.group }}"
+            description: "Écart de {{ $value | humanizePercentage }} par rapport aux 6 dernières heures pour ce groupe."
+            runbook: "mission-m7/runbook.md#scoringgrouprejectionshift"

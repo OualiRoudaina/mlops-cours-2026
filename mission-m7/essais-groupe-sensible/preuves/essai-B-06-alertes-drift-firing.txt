@@ -1,0 +1,53 @@
+Sun Dec 20 23:44:17 UTC 2026
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "ALERTS",
+                    "alertname": "ScoringDataDrift",
+                    "alertstate": "firing",
+                    "container": "pushgateway",
+                    "ct_trigger": "true",
+                    "endpoint": "http",
+                    "feature": "credit_amount",
+                    "job": "scoring-drift",
+                    "model": "scoring-model",
+                    "namespace": "monitoring",
+                    "pod": "prometheus-pushgateway-589c7894d9-v2r8c",
+                    "service": "prometheus-pushgateway",
+                    "severity": "warning",
+                    "team": "ml-platform"
+                },
+                "value": [
+                    1797810257.283,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "ALERTS",
+                    "alertname": "ScoringDataDrift",
+                    "alertstate": "firing",
+                    "container": "pushgateway",
+                    "ct_trigger": "true",
+                    "endpoint": "http",
+                    "feature": "foreign_worker",
+                    "job": "scoring-drift",
+                    "model": "scoring-model",
+                    "namespace": "monitoring",
+                    "pod": "prometheus-pushgateway-589c7894d9-v2r8c",
+                    "service": "prometheus-pushgateway",
+                    "severity": "warning",
+                    "team": "ml-platform"
+                },
+                "value": [
+                    1797810257.283,
+                    "1"
+                ]
+            }
+        ]
+    }
+}

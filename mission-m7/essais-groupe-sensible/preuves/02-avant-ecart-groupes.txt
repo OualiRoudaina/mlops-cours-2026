@@ -1,0 +1,9 @@
+(retranscrit depuis la sortie du terminal : mesure à 23:18:46 UTC, avant incident)
+age              <25                    ecart = 0.009
+age              >=25                   ecart = 0.005
+foreign_worker   no                     ecart = 0.044
+foreign_worker   yes                    ecart = 0.001
+personal_status  female div/dep/mar     ecart = 0.019
+personal_status  male div/sep           ecart = 0.039
+personal_status  male mar/wid           ecart = 0.028
+personal_status  male single            ecart = 0.001

@@ -1,0 +1,9 @@
+Sun Dec 20 23:54:37 UTC 2026
+age              <25                    ecart = 0.029
+age              >=25                   ecart = 0.008
+foreign_worker   no                     ecart = 0.113
+foreign_worker   yes                    ecart = 0.013
+personal_status  female div/dep/mar     ecart = 0.008
+personal_status  male div/sep           ecart = 0.172
+personal_status  male mar/wid           ecart = 0.066
+personal_status  male single            ecart = 0.021
