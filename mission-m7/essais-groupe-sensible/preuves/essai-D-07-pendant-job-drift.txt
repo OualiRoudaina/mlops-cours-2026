@@ -1,0 +1,6 @@
+own_telephone                   0.001  -
+housing                         0.000  -
+
+2/20 variables en dérive (part 0.10)
+Métriques poussées vers prometheus-pushgateway.monitoring:9091 (job=scoring-drift)
+Rapport Evidently : s3://monitoring/drift-reports/drift-20261221T001951Z.html

@@ -1,0 +1,22 @@
+Mon Dec 21 11:55:09 UTC 2026
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "ALERTS",
+                    "alertname": "ScoringNoTraffic",
+                    "alertstate": "pending",
+                    "severity": "warning",
+                    "team": "ml-platform"
+                },
+                "value": [
+                    1797854110.043,
+                    "1"
+                ]
+            }
+        ]
+    }
+}

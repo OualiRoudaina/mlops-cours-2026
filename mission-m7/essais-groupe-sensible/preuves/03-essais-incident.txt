@@ -1,0 +1,9 @@
+essai 1 : 23:19:02 UTC, interrompu (Ctrl-C) après ~283 s, 582 demandes
+essai 2 : 23:23:57 UTC, interrompu (Ctrl-C) après ~51 s, 110 demandes
+mesure à 23:24:56 : ecart foreign_worker=no = 0.134 (< 0.15) -> voir 04-essais-partiels-ecart-groupes.txt
+Sun Dec 20 23:28:38 UTC 2026
+Sun Dec 20 23:47:16 UTC 2026
+Sun Dec 20 23:57:31 UTC 2026
+Mon Dec 21 00:23:35 UTC 2026
+Mon Dec 21 00:26:04 UTC 2026
+Mon Dec 21 00:26:36 UTC 2026

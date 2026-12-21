@@ -1,0 +1,16 @@
+Mon Dec 21 11:59:36 UTC 2026
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {},
+                "value": [
+                    1797854376.587,
+                    "18.18957525925926"
+                ]
+            }
+        ]
+    }
+}
