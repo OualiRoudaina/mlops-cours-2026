@@ -1,8 +1,0 @@
-Sun Dec 20 23:37:03 UTC 2026
-{
-    "status": "success",
-    "data": {
-        "resultType": "vector",
-        "result": []
-    }
-}
