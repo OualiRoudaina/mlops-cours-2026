@@ -58,7 +58,7 @@ Horaires en UTC, le 21 décembre 2026.
 | 11:54:59 | Nouvelle reprise du trafic | `10-reprise-trafic.txt` |
 | 11:59:36 | Résolution : `ALERTS` vide, RPS = 18,2 req/s | `11-alerte-resolue.txt`, `11b-rps-reprise.txt` |
 
-Notification webhook.site : [FIRING] reçue à HH:MM UTC, [RESOLVED] reçue à HH:MM UTC.
+Notification webhook.site : [FIRING] reçue à 11:20 UTC, [RESOLVED] reçue à 11:50 UTC.
 
 ## 4. Les limites
 
