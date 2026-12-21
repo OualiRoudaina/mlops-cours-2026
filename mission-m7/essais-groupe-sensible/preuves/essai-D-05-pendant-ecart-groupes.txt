@@ -1,0 +1,9 @@
+Mon Dec 21 00:22:42 UTC 2026
+age              <25                    0.014
+age              >=25                   0.028
+foreign_worker   no                     0.155
+foreign_worker   yes                    nan
+personal_status  female div/dep/mar     0.029
+personal_status  male div/sep           0.195
+personal_status  male mar/wid           0.044
+personal_status  male single            0.038

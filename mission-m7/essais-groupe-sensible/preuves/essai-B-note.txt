@@ -1,0 +1,3 @@
+essai B (23:44 UTC) : flux dérivé 2 req/s (~10 % du trafic) foreign_worker=no + credit_amount x3.
+Résultat : ecart foreign_worker=no = 0.118, mais ScoringDataDrift firing (credit_amount, foreign_worker)
+et job de drift : 2/20 variables en dérive -> incident NON silencieux, flux trop important.

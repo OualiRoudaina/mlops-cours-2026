@@ -1,0 +1,6 @@
+job.batch/manual-m7-1102 created
+housing                         0.000  -
+
+0/20 variables en dérive (part 0.00)
+Métriques poussées vers prometheus-pushgateway.monitoring:9091 (job=scoring-drift)
+Rapport Evidently : s3://monitoring/drift-reports/drift-20261221T110222Z.html
