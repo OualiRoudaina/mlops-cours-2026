@@ -166,6 +166,14 @@ concluants.
   ré-entraînement sous contrainte (ExponentiatedGradient, qui n'utilise pas l'attribut en
   production) validé sur beaucoup plus de données avant tout usage réel.
 
+**Robustesse de ces écarts** (mission du Lab 8, `reports/mission_m8_bootstrap.txt`, 500
+rééchantillonnages du jeu de test, attribut `age`) : sur un seul tirage, le ratio d'acceptation du
+champion est de 0,70, mais il varie de 0,37 à 0,97 (IC 95 %) selon les 39 jeunes tirés ; la
+probabilité de passer sous la règle des 4/5 est de **70 %**. Avec le ThresholdOptimizer (objectif
+coût, appris sur l'entraînement), le ratio médian monte à 0,86 [0,63 ; 0,99] et cette probabilité
+tombe à **29 %**, pour un coût moyen de 120 au lieu de 105 (+14 %). Le risque est réduit, pas
+éliminé : l'effectif des jeunes (39) reste trop petit pour conclure.
+
 **SHAP** (`reports/shap_importance.json`, explainer linéaire, contributions en log-odds). Les
 variables les plus influentes sont `checking_status` (0,534), `savings_status` (0,278),
 `installment_commitment` (0,253), `credit_history` (0,247) et `purpose` (0,230). Rang des

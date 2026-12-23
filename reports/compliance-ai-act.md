@@ -63,7 +63,9 @@ déployée par Argo CD (Application `scoring-prod`)
 - **Équité mesurée** : les trois attributs passent sous la règle des 4/5 (ratio d'acceptation de
   0,70 pour `age`, 0,61 pour `personal_status` et `foreign_worker`), mais seul `age` repose sur des
   effectifs exploitables. Trois groupes ont moins de 30 demandes : rien n'est concluant pour
-  eux. Aucune atténuation n'est déployée.
+  eux. Aucune atténuation n'est déployée. Pour `age`, le bootstrap de la mission donne 70 % de
+  chances de passer sous la règle des 4/5 avec le champion, et 29 % avec un ThresholdOptimizer
+  (+14 % de coût) : le risque de discrimination reste réel même après atténuation.
 - **Qualité des données** : données de 1973-1975, une seule banque, attribut `personal_status`
   mal codé d'après Grömping (2019). Les résultats d'équité sont des ordres de grandeur.
 - **Cybersécurité** : l'image durcie garde 21 CVE HIGH (dont `libc6`), sans correctif pour
