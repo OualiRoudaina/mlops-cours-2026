@@ -1,0 +1,5 @@
+Champion v9 · attribut age · 500 rééchantillonnages du jeu de test
+Règle des 4/5 : ratio d'acceptation >= 0.8
+stratégie                  ratio médian      IC 95 % ratio  P(ratio<0,8)  coût moyen
+champion                           0.71 [ 0.37 ;  0.97]           70%       105.0
+threshold_optimizer_cout           0.86 [ 0.63 ;  0.99]           29%       120.0
