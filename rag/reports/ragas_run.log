@@ -1,0 +1,20 @@
+Evaluating: Quels outils utilise-t-on pour versionner les donn...
+Evaluating: Quel stockage objet S3 le cours utilise-t-il, et p...
+Evaluating: Comment désigner le modèle en production dans le r...
+Evaluating: Dans quel format MLflow 3 sérialise-t-il un modèle...
+Evaluating: Quel jeu de données sert de fil rouge au cours ?...
+
+Juge : openai/gpt-oss-20b — 5 questions × 4 métriques
+Scored 1/5: faithfulness=1.00, answer_relevancy=0.87, context_precision=0.64, context_recall=0.50
+Scored 2/5: faithfulness=1.00, answer_relevancy=0.94, context_precision=0.92, context_recall=1.00
+API call failed on attempt 1: Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+Max retries exceeded. Total attempts: 1, Last error: Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}
+  [3] faithfulness: échec (InstructorRetryException: Error code: 400 - {'error': {'message': "Failed to validate JSON. Please adjust )
+Scored 3/5: faithfulness=nan, answer_relevancy=0.81, context_precision=0.89, context_recall=1.00
+Scored 4/5: faithfulness=1.00, answer_relevancy=0.94, context_precision=1.00, context_recall=0.50
+Scored 5/5: faithfulness=1.00, answer_relevancy=0.43, context_precision=0.00, context_recall=0.00
+
+=== RESULTATS RAGAS ===
+{'faithfulness': 1.0, 'answer_relevancy': 0.797, 'context_precision': 0.689, 'context_recall': 0.6}
+
+Details sauves dans /home/msi/Bureau/final-semestre/mlops/mlops-cours-2026/rag/reports/ragas_results.csv
