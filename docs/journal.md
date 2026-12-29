@@ -13,17 +13,10 @@ Mode d'emploi (à garder en tête du fichier) :
   quand vous aurez écrit la vôtre.
 -->
 
-**Binôme :** [À compléter : @pseudo-github-1 (Prénom Nom), @pseudo-github-2 (Prénom Nom)]
-**Repo :** [À compléter : https://github.com/VOTRE_USER/mlops-cours-2026]
-**Dataset :** [À compléter : german-credit (fil rouge) ou nom du dataset validé + lien de l'issue]
-**Extensions :** [À compléter au plus tard en fin de S5 : @pseudo-1 → ext/<nom> · @pseudo-2 → ext/<nom>]
-
-## S0 — AAAA-MM-JJ — Exemple d'entrée (à supprimer)
-
-- **Pilote / copilote :** @alice / @bob
-- **Fait :** Lab 1 étapes 1 à 5 ; `dvc push` OK ; premier run MLflow dans l'expérience `scoring` (#3).
-- **Bloqué / appris :** `dvc push` refusé (identifiants absents de `.dvc/config.local`, corrigé).
-- **Prochaine étape :** Bob pilote le Lab 1 étapes 6-8 ; ouvrir l'ADR 0001 (métrique de promotion).
+**Binôme :** @OualiRoudaina (Roudaina Ouali), @nourghouil (Nour Ghouil), option A, repo commun
+**Repo :** https://github.com/OualiRoudaina/mlops-cours-2026
+**Dataset :** german-credit (fil rouge, Statlog German Credit UCI)
+**Extensions :** à déclarer avant la fin de S5 (une par membre, différentes)
 
 <!-- Vos entrées commencent ici. Modèle :
 
@@ -35,3 +28,24 @@ Mode d'emploi (à garder en tête du fichier) :
 - **Prochaine étape :**
 
 -->
+
+## S9 — 2026-12-28 — Lab 10 : mini-projet, état des lieux
+
+- **Pilote / copilote :** @OualiRoudaina / @nourghouil
+- **Fait :** Lab 9 intégré dans `main` (PR #19) ; pré-contrôle `check.sh --sans-cluster` lancé : socle M0-M8 en place, manquent ADR, dataset card, README projet, tags, extensions, rapport, poster, déploiement cloud.
+- **Bloqué / appris :** extensions pas encore déclarées (une par membre, deux différentes).
+- **Prochaine étape :** ADR 0001-0003, dataset card, README projet, déclarer les extensions.
+
+## S9 — 2026-12-28 — J0 : organisation, ADR et dataset card
+
+- **Pilote / copilote :** @OualiRoudaina / @nourghouil
+- **Fait :** option A déclarée dans le README et ADR-0002 ; ADR-0001 (seuil de promotion et coût) ; dataset card complétée (hash DVC, GX, drift Lab 7).
+- **Bloqué / appris :** `load_config` ne s'exécute pas sur Windows sans `uv sync` : contrôles du socle à lancer dans la VM.
+- **Prochaine étape :** `make check-m10 JALON=j0` dans la VM, puis tag `j0`.
+
+## S9 — 2026-12-29 — Lab 10 : README projet
+
+- **Pilote / copilote :** @OualiRoudaina / @nourghouil
+- **Fait :** README remplacé par celui du projet (ancien README dans `docs/cours-README.md`) ; ADR-0001 passé à « accepté » avec le seuil 0,3182 de la model card.
+- **Bloqué / appris :** sections « Projet en ligne » et « Extensions » à compléter ; fournisseur cloud non choisi.
+- **Prochaine étape :** choisir fournisseur cloud et extensions, tags `j0`/`j1` après `make check-m10` dans la VM.
